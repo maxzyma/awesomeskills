@@ -1,5 +1,5 @@
 # awesomeskills — a trust-first index of public agent/Claude skills
-# Generated 2026-09-02T10:48:09+00:00. Human + agent readable. Full data: /index.json
+# Generated 2026-12-04T07:58:15+00:00. Human + agent readable. Full data: /index.json
 # health/security/repo grade are deterministic; optional summaries are agent enrichment
 
 - uctm-init (davepoon/buildwithclaude/plugins/agents-uc-taskmanager/skills/init) — health 91, security pass, en
@@ -1158,6 +1158,9 @@
 - quickdesign (anthropics/claude-plugins-community/quickdesign/skills/quickdesign) — health 50, security pass, en
   Use the `quickdesign` CLI to generate AI media — UGC promo videos, image edits, product creatives, video upscales — through Seedance, Kling, Sora2, Nano Banana, and GPT Image. Invoke this skill whenever the user asks for a talking-avatar video, multi-segment ad / promo / explainer, image edit (object swap, angle change, state change), product photoshoot, or video upscale via QuickDesign.
   https://github.com/anthropics/claude-plugins-community/tree/main/quickdesign/skills/quickdesign
+- foreclosuredatahub (foreclosuredatahub/foreclosuredatahub-agent-skills/skills/foreclosuredatahub) — health 50, security pass, en
+  Search Foreclosure Data Hub property feeds, trustee sales, sheriff sales, tax sales, tax delinquency and early filings with an existing API key through REST or MCP.
+  https://github.com/foreclosuredatahub/foreclosuredatahub-agent-skills/tree/main/skills/foreclosuredatahub
 - eli5 (anthropics/claude-plugins-community/eli5/skills/eli5) — health 50, security pass, en
   Explain a topic like I'm a 5 year old. Use when the user types /eli5 <topic> or asks for a dead-simple picture explainer of how something works.
   https://github.com/anthropics/claude-plugins-community/tree/main/eli5/skills/eli5
