@@ -1,6 +1,6 @@
 {
   "schema_version": "0.4",
-  "generated_at": "2026-09-02T10:48:09+00:00",
+  "generated_at": "2026-12-04T07:58:15+00:00",
   "repos": {
     "BehiSecc/awesome-claude-skills": {
       "health": 75,
@@ -1519,6 +1519,28 @@
       "frontmatter_pass_rate": 1.0,
       "skill_count": 1,
       "overall_score": 67,
+      "overall_grade": "C",
+      "score_policy": "deterministic-v1"
+    },
+    "foreclosuredatahub/foreclosuredatahub-agent-skills": {
+      "health": 50,
+      "security": {
+        "pass": 1
+      },
+      "license": {
+        "known": 1
+      },
+      "collection_coverage": {
+        "discovered_skill_count": 1,
+        "selected_skill_count": 1,
+        "omitted_skill_count": 0,
+        "selection_limit": 30,
+        "complete": true,
+        "reason": "complete"
+      },
+      "frontmatter_pass_rate": 1.0,
+      "skill_count": 1,
+      "overall_score": 58,
       "overall_grade": "C",
       "score_policy": "deterministic-v1"
     }
@@ -38390,6 +38412,80 @@
       "enrichment_status": "pending"
     },
     {
+      "id": "foreclosuredatahub/foreclosuredatahub-agent-skills/skills/foreclosuredatahub",
+      "name": "foreclosuredatahub",
+      "summary": "Search Foreclosure Data Hub property feeds, trustee sales, sheriff sales, tax sales, tax delinquency and early filings with an existing API key through REST or MCP.",
+      "source_repo": "foreclosuredatahub/foreclosuredatahub-agent-skills",
+      "source_url": "https://github.com/foreclosuredatahub/foreclosuredatahub-agent-skills/tree/main/skills/foreclosuredatahub",
+      "kind": "skill",
+      "level": "skill",
+      "path": "skills/foreclosuredatahub/SKILL.md",
+      "source_ref": "bb0b7f27072f0af7a15041fd8dd7529df2e5af9d",
+      "source_ref_kind": "commit",
+      "source_branch": "main",
+      "content_sha256": "a04016c559fb1689b86a2a0029e24042673b9de763ab5512bdf3bee5741021d3",
+      "files": [
+        {
+          "path": "skills/foreclosuredatahub/SKILL.md",
+          "sha256": "a04016c559fb1689b86a2a0029e24042673b9de763ab5512bdf3bee5741021d3",
+          "role": "skill"
+        },
+        {
+          "path": "skills/foreclosuredatahub/scripts/client.py",
+          "sha256": "3640824618e9df798efeb0094d2a89347b0acf89ed4208934d8a355b020d35c8",
+          "role": "executable"
+        }
+      ],
+      "files_complete": true,
+      "trust": {
+        "health": 50,
+        "health_factors": {
+          "recency_days": 33,
+          "stars": 0,
+          "forks": 0,
+          "watchers": 0,
+          "age_days": 33,
+          "archived": false,
+          "maintenance_basis": "issues-per-maintainer",
+          "open_issues": 0,
+          "maintainers": 1,
+          "issues_per_maintainer": 0.0,
+          "open_prs": 0,
+          "top_contributor_commits": 1,
+          "parts": {
+            "recency": 24,
+            "maintenance": 25,
+            "engagement": 0,
+            "maturity": 1
+          }
+        },
+        "security": "pass",
+        "security_findings": [],
+        "security_scope": "SKILL.md + executable text files",
+        "security_complete": true,
+        "executable_files_discovered": 1,
+        "executable_files_scanned": 1,
+        "license": "known",
+        "license_path": "LICENSE",
+        "collection_coverage": {
+          "discovered_skill_count": 1,
+          "selected_skill_count": 1,
+          "omitted_skill_count": 0,
+          "selection_limit": 30,
+          "complete": true,
+          "reason": "complete"
+        },
+        "zh": false
+      },
+      "frontmatter": {
+        "valid": true,
+        "issues": [],
+        "headings": 0,
+        "code_blocks": 1
+      },
+      "enrichment_status": "pending"
+    },
+    {
       "id": "anthropics/claude-plugins-community/eli5/skills/eli5",
       "name": "eli5",
       "summary": "Explain a topic like I'm a 5 year old. Use when the user types /eli5 <topic> or asks for a dead-simple picture explainer of how something works.",
@@ -41770,7 +41866,7 @@
     "fresh": 31,
     "legacy": 105,
     "stale": 3,
-    "pending": 277,
-    "total_skills": 416
+    "pending": 278,
+    "total_skills": 417
   }
 }
