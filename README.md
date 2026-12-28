@@ -120,7 +120,9 @@ of the reproducibility check, because it depends on an external moving target.
 
 ## License
 
-[Apache-2.0](LICENSE).
+[MITNC-1.0 (MIT + NO CLAUDE)](LICENSE) permits commercial use, modification and redistribution.
+Section 2 excludes Anthropic and the other parties it defines. Keep the copyright notice,
+permission notice and exclusion with copies and substantial portions.
 
 The index describes public repositories; each indexed skill remains under its own
 repository's license, and the entry links to the source so that license is one click away.
